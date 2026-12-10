@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Product — Trendy Tees</title>
+  <meta name="description" content="Shop small-batch organic cotton tees from Trendy Tees.">
+  <meta name="theme-color" content="#f43f8e">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..700&family=Instrument+Serif:ital@0;1&family=Inter:wght@300..700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <div class="announce">
+    <div class="container announce-inner">
+      <p><span class="dot"></span>Free shipping over $75 · Easy 30-day returns</p>
+      <p class="announce-side">Drop 04 — The Pink Room</p>
+    </div>
+  </div>
+
+  <header class="site-header" data-header>
+    <div class="container header-inner">
+      <button class="nav-toggle" type="button" data-nav-open aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav">
+        <span></span><span></span><span></span>
+      </button>
+      <a class="brand" href="index.html" aria-label="Trendy Tees home">trendy<span>.</span>tees</a>
+      <nav class="primary-nav" aria-label="Primary">
+        <a href="shop.html" class="is-current">Shop</a>
+        <a href="shop.html?collection=graphic">Graphic</a>
+        <a href="shop.html?collection=oversized">Oversized</a>
+        <a href="about.html">Our story</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-btn" type="button" data-search-open aria-label="Search products">
+          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="m16 16 4.5 4.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+        </button>
+        <button class="bag-btn" type="button" data-cart-open aria-label="Open shopping bag">
+          Bag <span class="bag-count" data-cart-count>0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="pdp">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb" data-pdp-breadcrumb>
+          <a href="index.html">Home</a>
+          <span class="sep" aria-hidden="true">/</span>
+          <a href="shop.html">Shop</a>
+          <span class="sep" aria-hidden="true">/</span>
+          <span aria-current="page">Product</span>
+        </nav>
+        <div class="pdp-grid" data-pdp></div>
+        <noscript>
+          <div class="empty-state">
+            <h2>Turn on JavaScript to view this product.</h2>
+            <p>Our product page needs JavaScript for the gallery, sizes and bag. You can browse the full catalogue from the shop.</p>
+            <a class="btn btn--primary" href="shop.html">Back to shop</a>
+          </div>
+        </noscript>
+      </div>
+    </section>
+
+    <section class="related section" data-related-section hidden aria-labelledby="related-title">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-head-copy">
+            <p class="eyebrow">Complete the fit</p>
+            <h2 class="section-title" id="related-title">You might also<br><em>live in these.</em></h2>
+          </div>
+          <a class="link-arrow" href="shop.html">Shop all tees
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12h15m0 0-5.5-5.5M19 12l-5.5 5.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </div>
+        <div class="product-grid" data-related></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a class="brand" href="index.html">trendy<span>.</span>tees</a>
+          <p>Small-batch tees with a point of view. Designed in our studio, printed by hand, made to be worn out.</p>
+          <form class="footer-news" data-newsletter novalidate>
+            <label class="sr-only" for="footer-email">Email address</label>
+            <input id="footer-email" name="email" type="email" placeholder="Your email" required>
+            <button class="btn btn--pink btn--small" type="submit">Join</button>
+          </form>
+          <p class="footer-news-note" data-newsletter-note aria-live="polite"></p>
+        </div>
+        <nav class="footer-col" aria-label="Shop">
+          <h3>Shop</h3>
+          <a href="shop.html">All tees</a>
+          <a href="shop.html?collection=graphic">Graphic</a>
+          <a href="shop.html?collection=oversized">Oversized</a>
+          <a href="shop.html?collection=essentials">Essentials</a>
+          <a href="shop.html?collection=limited">Limited runs</a>
+        </nav>
+        <nav class="footer-col" aria-label="Help">
+          <h3>Help</h3>
+          <a href="contact.html#faq">Shipping &amp; returns</a>
+          <a href="contact.html#faq">Size guide</a>
+          <a href="order.html">Track an order</a>
+          <a href="contact.html">Contact us</a>
+        </nav>
+        <nav class="footer-col" aria-label="Studio">
+          <h3>Studio</h3>
+          <a href="about.html">Our story</a>
+          <a href="about.html#process">How it's made</a>
+          <a href="contact.html">Visit the studio</a>
+          <a href="shop.html">The catalogue</a>
+        </nav>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Trendy Tees. Demo storefront — no orders are processed.</p>
+        <div class="pay-list" aria-label="Accepted payment methods">
+          <span>Visa</span><span>Mastercard</span><span>Amex</span><span>PayPal</span><span>Apple Pay</span>
+        </div>
+      </div>
+      <div class="footer-wordmark" aria-hidden="true">trendy.tees</div>
+    </div>
+  </footer>
+
+  <script src="assets/js/data.js" defer></script>
+  <script src="assets/js/app.js" defer></script>
+  <script src="assets/js/product.js" defer></script>
+</body>
+</html>

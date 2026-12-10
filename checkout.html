@@ -1,0 +1,345 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Checkout — Trendy Tees</title>
+  <meta name="description" content="Secure checkout for your Trendy Tees order.">
+  <meta name="theme-color" content="#f43f8e">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..700&family=Instrument+Serif:ital@0;1&family=Inter:wght@300..700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <div class="announce">
+    <div class="container announce-inner">
+      <p><span class="dot"></span>Free shipping over $75 · Easy 30-day returns</p>
+      <p class="announce-side">Drop 04 — The Pink Room</p>
+    </div>
+  </div>
+
+  <header class="site-header" data-header>
+    <div class="container header-inner">
+      <button class="nav-toggle" type="button" data-nav-open aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav">
+        <span></span><span></span><span></span>
+      </button>
+      <a class="brand" href="index.html" aria-label="Trendy Tees home">trendy<span>.</span>tees</a>
+      <nav class="primary-nav" aria-label="Primary">
+        <a href="shop.html" class="is-current">Shop</a>
+        <a href="shop.html?collection=graphic">Graphic</a>
+        <a href="shop.html?collection=oversized">Oversized</a>
+        <a href="about.html">Our story</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-btn" type="button" data-search-open aria-label="Search products">
+          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="m16 16 4.5 4.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+        </button>
+        <button class="bag-btn" type="button" data-cart-open aria-label="Open shopping bag">
+          Bag <span class="bag-count" data-cart-count>0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Home</a>
+          <span class="sep" aria-hidden="true">/</span>
+          <a href="cart.html">Bag</a>
+          <span class="sep" aria-hidden="true">/</span>
+          <span aria-current="page">Checkout</span>
+        </nav>
+        <div class="page-hero-grid">
+          <div>
+            <p class="eyebrow">Checkout</p>
+            <h1 class="page-title">Almost <em>yours.</em></h1>
+            <p class="page-lede">One last step. Your details stay on this device in this demo — nothing is charged or stored remotely.</p>
+          </div>
+          <div class="page-hero-aside">
+            <strong>Secure checkout</strong>
+            <span>Free shipping over $75</span>
+            <span>30-day easy returns</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="checkout-page">
+      <div class="container">
+        <div class="checkout-steps" aria-label="Checkout progress">
+          <span class="step is-done"><span class="step-num" aria-hidden="true">✓</span>Bag</span>
+          <span class="step-sep" aria-hidden="true"></span>
+          <span class="step is-current"><span class="step-num" aria-hidden="true">2</span>Details</span>
+          <span class="step-sep" aria-hidden="true"></span>
+          <span class="step"><span class="step-num" aria-hidden="true">3</span>Confirmation</span>
+        </div>
+
+        <div class="checkout-layout" data-checkout-layout>
+          <form class="checkout-form" data-checkout-form novalidate>
+            <section class="form-section" aria-labelledby="contact-heading">
+              <div class="form-section-head">
+                <h2 id="contact-heading">Contact</h2>
+                <p>We'll send your receipt here.</p>
+              </div>
+              <div class="form-grid">
+                <div class="field span-2">
+                  <label for="email">Email address <span class="req" aria-hidden="true">*</span></label>
+                  <input class="input" id="email" name="email" type="email" autocomplete="email" inputmode="email" aria-describedby="email-error">
+                  <p class="field-error" id="email-error" data-error></p>
+                </div>
+              </div>
+            </section>
+
+            <section class="form-section" aria-labelledby="shipping-heading">
+              <div class="form-section-head">
+                <h2 id="shipping-heading">Shipping address</h2>
+                <p>Where should we send it?</p>
+              </div>
+              <div class="form-grid">
+                <div class="field">
+                  <label for="first-name">First name <span class="req" aria-hidden="true">*</span></label>
+                  <input class="input" id="first-name" name="firstName" type="text" autocomplete="given-name" aria-describedby="first-name-error">
+                  <p class="field-error" id="first-name-error" data-error></p>
+                </div>
+                <div class="field">
+                  <label for="last-name">Last name <span class="req" aria-hidden="true">*</span></label>
+                  <input class="input" id="last-name" name="lastName" type="text" autocomplete="family-name" aria-describedby="last-name-error">
+                  <p class="field-error" id="last-name-error" data-error></p>
+                </div>
+                <div class="field span-2">
+                  <label for="address1">Address <span class="req" aria-hidden="true">*</span></label>
+                  <input class="input" id="address1" name="address1" type="text" autocomplete="address-line1" aria-describedby="address1-error">
+                  <p class="field-error" id="address1-error" data-error></p>
+                </div>
+                <div class="field span-2">
+                  <label for="address2">Apartment, suite, etc. <span class="field-hint">(optional)</span></label>
+                  <input class="input" id="address2" name="address2" type="text" autocomplete="address-line2">
+                </div>
+                <div class="field">
+                  <label for="city">City <span class="req" aria-hidden="true">*</span></label>
+                  <input class="input" id="city" name="city" type="text" autocomplete="address-level2" aria-describedby="city-error">
+                  <p class="field-error" id="city-error" data-error></p>
+                </div>
+                <div class="field">
+                  <label for="state">State / region <span class="req" aria-hidden="true">*</span></label>
+                  <input class="input" id="state" name="state" type="text" autocomplete="address-level1" aria-describedby="state-error">
+                  <p class="field-error" id="state-error" data-error></p>
+                </div>
+                <div class="field">
+                  <label for="zip">Postal code <span class="req" aria-hidden="true">*</span></label>
+                  <input class="input" id="zip" name="zip" type="text" autocomplete="postal-code" inputmode="text" aria-describedby="zip-error">
+                  <p class="field-error" id="zip-error" data-error></p>
+                </div>
+                <div class="field">
+                  <label for="country">Country <span class="req" aria-hidden="true">*</span></label>
+                  <select id="country" name="country" autocomplete="country-name" aria-describedby="country-error">
+                    <option value="US">United States</option>
+                    <option value="CA">Canada</option>
+                    <option value="GB">United Kingdom</option>
+                    <option value="AU">Australia</option>
+                    <option value="NZ">New Zealand</option>
+                    <option value="DE">Germany</option>
+                    <option value="FR">France</option>
+                    <option value="NL">Netherlands</option>
+                  </select>
+                  <p class="field-error" id="country-error" data-error></p>
+                </div>
+                <div class="field span-2">
+                  <label for="phone">Phone <span class="field-hint">(optional — for delivery updates)</span></label>
+                  <input class="input" id="phone" name="phone" type="tel" autocomplete="tel" inputmode="tel">
+                </div>
+              </div>
+            </section>
+
+            <section class="form-section" aria-labelledby="delivery-heading">
+              <div class="form-section-head">
+                <h2 id="delivery-heading">Delivery</h2>
+                <p>Choose your speed.</p>
+              </div>
+              <div class="radio-list">
+                <label class="radio-card">
+                  <input type="radio" name="shipping" value="standard" checked>
+                  <span class="radio-card-body">
+                    <strong>Standard delivery</strong>
+                    <span>4–6 business days · tracked</span>
+                  </span>
+                  <span class="radio-card-price" data-standard-price>Free</span>
+                </label>
+                <label class="radio-card">
+                  <input type="radio" name="shipping" value="express">
+                  <span class="radio-card-body">
+                    <strong>Express delivery</strong>
+                    <span>2–3 business days · tracked</span>
+                  </span>
+                  <span class="radio-card-price">$12</span>
+                </label>
+              </div>
+            </section>
+
+            <section class="form-section" aria-labelledby="payment-heading">
+              <div class="form-section-head">
+                <h2 id="payment-heading">Payment</h2>
+                <p>All transactions are encrypted.</p>
+              </div>
+              <div class="form-grid">
+                <div class="field span-2">
+                  <label for="card-name">Name on card <span class="req" aria-hidden="true">*</span></label>
+                  <input class="input" id="card-name" name="cardName" type="text" autocomplete="cc-name" aria-describedby="card-name-error">
+                  <p class="field-error" id="card-name-error" data-error></p>
+                </div>
+                <div class="field span-2">
+                  <label for="card-number">Card number <span class="req" aria-hidden="true">*</span></label>
+                  <input class="input" id="card-number" name="cardNumber" type="text" autocomplete="cc-number" inputmode="numeric" placeholder="4242 4242 4242 4242" maxlength="23" aria-describedby="card-number-error">
+                  <p class="field-error" id="card-number-error" data-error></p>
+                </div>
+                <div class="field">
+                  <label for="card-expiry">Expiry <span class="req" aria-hidden="true">*</span></label>
+                  <input class="input" id="card-expiry" name="cardExpiry" type="text" autocomplete="cc-exp" inputmode="numeric" placeholder="MM / YY" maxlength="7" aria-describedby="card-expiry-error">
+                  <p class="field-error" id="card-expiry-error" data-error></p>
+                </div>
+                <div class="field">
+                  <label for="card-cvc">CVC <span class="req" aria-hidden="true">*</span></label>
+                  <input class="input" id="card-cvc" name="cardCvc" type="text" autocomplete="cc-csc" inputmode="numeric" placeholder="123" maxlength="4" aria-describedby="card-cvc-error">
+                  <p class="field-error" id="card-cvc-error" data-error></p>
+                </div>
+              </div>
+
+              <label class="checkbox-row" for="billing-same">
+                <input id="billing-same" name="billingSame" type="checkbox" checked>
+                <span>Billing address is the same as my shipping address</span>
+              </label>
+
+              <div class="form-grid billing-block" data-billing-block hidden>
+                <div class="field span-2">
+                  <label for="billing-address1">Billing address <span class="req" aria-hidden="true">*</span></label>
+                  <input class="input" id="billing-address1" name="billingAddress1" type="text" autocomplete="billing address-line1" aria-describedby="billing-address1-error">
+                  <p class="field-error" id="billing-address1-error" data-error></p>
+                </div>
+                <div class="field">
+                  <label for="billing-city">City <span class="req" aria-hidden="true">*</span></label>
+                  <input class="input" id="billing-city" name="billingCity" type="text" autocomplete="billing address-level2" aria-describedby="billing-city-error">
+                  <p class="field-error" id="billing-city-error" data-error></p>
+                </div>
+                <div class="field">
+                  <label for="billing-state">State / region <span class="req" aria-hidden="true">*</span></label>
+                  <input class="input" id="billing-state" name="billingState" type="text" autocomplete="billing address-level1" aria-describedby="billing-state-error">
+                  <p class="field-error" id="billing-state-error" data-error></p>
+                </div>
+                <div class="field">
+                  <label for="billing-zip">Postal code <span class="req" aria-hidden="true">*</span></label>
+                  <input class="input" id="billing-zip" name="billingZip" type="text" autocomplete="billing postal-code" aria-describedby="billing-zip-error">
+                  <p class="field-error" id="billing-zip-error" data-error></p>
+                </div>
+                <div class="field">
+                  <label for="billing-country">Country <span class="req" aria-hidden="true">*</span></label>
+                  <select id="billing-country" name="billingCountry" autocomplete="billing country-name">
+                    <option value="US">United States</option>
+                    <option value="CA">Canada</option>
+                    <option value="GB">United Kingdom</option>
+                    <option value="AU">Australia</option>
+                    <option value="NZ">New Zealand</option>
+                    <option value="DE">Germany</option>
+                    <option value="FR">France</option>
+                    <option value="NL">Netherlands</option>
+                  </select>
+                  <p class="field-error" id="billing-country-error" data-error></p>
+                </div>
+              </div>
+
+              <p class="demo-note">Demo checkout — no payment is captured. Use a test card such as 4242 4242 4242 4242 with any future expiry and CVC.</p>
+            </section>
+
+            <div>
+              <button class="btn btn--primary btn--block" type="submit" data-place-order>Place order — $0</button>
+              <p class="summary-note" style="text-align:center;margin-top:0.7rem">By placing this order you agree to the demo terms. <a href="contact.html#faq" style="text-decoration:underline">Shipping &amp; returns</a>.</p>
+            </div>
+          </form>
+
+          <aside class="checkout-summary" aria-label="Order summary">
+            <div class="form-section-head" style="padding-bottom:0.2rem;border-bottom:0">
+              <h2>Your order</h2>
+              <a class="link-arrow" href="cart.html" style="font-size:0.72rem">Edit bag</a>
+            </div>
+            <div class="checkout-items" data-checkout-items></div>
+            <div class="summary-rows" data-checkout-rows></div>
+            <div class="summary-total">
+              <span>Total</span>
+              <strong data-checkout-total>$0</strong>
+            </div>
+            <div class="checkout-secure">
+              <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="4" y="10" width="16" height="10" rx="2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M8 10V7a4 4 0 0 1 8 0v3" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
+              Encrypted &amp; secure · SSL protected
+            </div>
+            <div class="demo-note">This is a storefront demo. Nothing will be charged or shipped.</div>
+          </aside>
+        </div>
+
+        <div class="empty-state" data-checkout-empty hidden>
+          <p class="eyebrow">Your bag is empty</p>
+          <h2>There's nothing to check out.</h2>
+          <p>Add a tee or two first — the new drop is waiting.</p>
+          <a class="btn btn--primary" href="shop.html">Shop the drop</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a class="brand" href="index.html">trendy<span>.</span>tees</a>
+          <p>Small-batch tees with a point of view. Designed in our studio, printed by hand, made to be worn out.</p>
+          <form class="footer-news" data-newsletter novalidate>
+            <label class="sr-only" for="footer-email">Email address</label>
+            <input id="footer-email" name="email" type="email" placeholder="Your email" required>
+            <button class="btn btn--pink btn--small" type="submit">Join</button>
+          </form>
+          <p class="footer-news-note" data-newsletter-note aria-live="polite"></p>
+        </div>
+        <nav class="footer-col" aria-label="Shop">
+          <h3>Shop</h3>
+          <a href="shop.html">All tees</a>
+          <a href="shop.html?collection=graphic">Graphic</a>
+          <a href="shop.html?collection=oversized">Oversized</a>
+          <a href="shop.html?collection=essentials">Essentials</a>
+          <a href="shop.html?collection=limited">Limited runs</a>
+        </nav>
+        <nav class="footer-col" aria-label="Help">
+          <h3>Help</h3>
+          <a href="contact.html#faq">Shipping &amp; returns</a>
+          <a href="contact.html#faq">Size guide</a>
+          <a href="order.html">Track an order</a>
+          <a href="contact.html">Contact us</a>
+        </nav>
+        <nav class="footer-col" aria-label="Studio">
+          <h3>Studio</h3>
+          <a href="about.html">Our story</a>
+          <a href="about.html#process">How it's made</a>
+          <a href="contact.html">Visit the studio</a>
+          <a href="shop.html">The catalogue</a>
+        </nav>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Trendy Tees. Demo storefront — no orders are processed.</p>
+        <div class="pay-list" aria-label="Accepted payment methods">
+          <span>Visa</span><span>Mastercard</span><span>Amex</span><span>PayPal</span><span>Apple Pay</span>
+        </div>
+      </div>
+      <div class="footer-wordmark" aria-hidden="true">trendy.tees</div>
+    </div>
+  </footer>
+
+  <script src="assets/js/data.js" defer></script>
+  <script src="assets/js/app.js" defer></script>
+  <script src="assets/js/checkout.js" defer></script>
+</body>
+</html>
