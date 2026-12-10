@@ -587,6 +587,22 @@
     window.addEventListener('scroll', onScroll, { passive: true });
   };
 
+  const initScrollProgress = () => {
+    if ($('.scroll-progress')) return;
+    const bar = document.createElement('div');
+    bar.className = 'scroll-progress';
+    bar.setAttribute('aria-hidden', 'true');
+    document.body.appendChild(bar);
+    const update = () => {
+      const max = document.documentElement.scrollHeight - window.innerHeight;
+      const progress = max > 0 ? Math.min(1, Math.max(0, window.scrollY / max)) : 0;
+      bar.style.transform = `scaleX(${progress})`;
+    };
+    update();
+    window.addEventListener('scroll', update, { passive: true });
+    window.addEventListener('resize', update);
+  };
+
   /* ── Reveals ──────────────────────────────────────────── */
 
   let revealObserver = null;
@@ -763,6 +779,7 @@
     ensureSearch();
     ensureMobileNav();
     initHeader();
+    initScrollProgress();
     bindEvents();
     initNewsletters();
     updateCounts();

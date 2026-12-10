@@ -5,15 +5,17 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Trendy Tees — Statement tees for the beautifully unfiltered</title>
   <meta name="description" content="Trendy Tees is a small-batch tee studio making expressive, everyday essentials from organic cotton. Shop graphic tees, oversized fits and clean essentials.">
-  <meta name="theme-color" content="#f43f8e">
+  <meta name="theme-color" content="#cf2e63">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="preconnect" href="https://images.unsplash.com">
-  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..700&family=Instrument+Serif:ital@0;1&family=Inter:wght@300..700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800&family=Fraunces:ital,opsz,wght@0,9..144,400..900;1,9..144,400..900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/styles.css">
+  <link rel="stylesheet" href="assets/css/refresh.css">
+  <link rel="stylesheet" href="assets/css/variants.css">
 </head>
-<body>
+<body class="variant-1">
   <a class="skip-link" href="#main">Skip to content</a>
 
   <div class="announce">
@@ -48,48 +50,42 @@
   </header>
 
   <main id="main">
-    <section class="hero">
-      <div class="container hero-grid">
-        <div class="hero-copy">
-          <p class="eyebrow" data-reveal>Drop 04 — The Pink Room</p>
-          <h1 class="hero-title" data-reveal style="--d:70ms">Wear it like<br>you <em>mean it.</em></h1>
-          <p class="hero-lede" data-reveal style="--d:140ms">
+    <section class="hero-v1" aria-labelledby="hero-title">
+      <div class="hero-v1-media" aria-hidden="true">
+        <img class="hero-v1-bg"
+          src="https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?auto=format&fit=crop&w=2000&h=1250&q=85"
+          alt="" width="2000" height="1250" fetchpriority="high" decoding="async">
+        <div class="hero-v1-scrim"></div>
+      </div>
+
+      <div class="container hero-v1-inner">
+        <div class="hero-v1-copy">
+          <p class="eyebrow hero-eyebrow">Drop 04 — The Pink Room</p>
+          <h1 class="hero-v1-title" id="hero-title">Wear it like<br>you <em>mean it.</em></h1>
+          <p class="hero-v1-lede">
             Small-batch tees with a point of view. Hand-pulled prints, heavyweight organic cotton,
             and silhouettes built to be lived in — not saved for later.
           </p>
-          <div class="hero-actions" data-reveal style="--d:210ms">
+          <div class="hero-actions">
             <a class="btn btn--primary" href="shop.html">Shop the drop
               <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12h15m0 0-5.5-5.5M19 12l-5.5 5.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
             </a>
             <a class="btn btn--ghost" href="shop.html?collection=graphic">Graphic tees</a>
           </div>
-          <ul class="hero-notes" data-reveal style="--d:280ms">
-            <li>GOTS organic cotton</li>
-            <li>Printed in small batches</li>
-            <li>Free shipping over $75</li>
-          </ul>
         </div>
 
-        <div class="hero-media" data-reveal style="--d:120ms">
-          <div class="hero-main">
-            <img src="https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?auto=format&fit=crop&w=1000&h=1250&q=82"
-              alt="Model wearing the Skeleton Hand oversized tee against a pink studio wall"
-              width="1000" height="1250" fetchpriority="high" decoding="async">
-          </div>
-          <a class="hero-mini" href="product.html?id=original-cat" aria-label="Shop the Original Cat Graphic Tee">
-            <img src="https://images.unsplash.com/photo-1576566588028-4147f3842f27?auto=format&fit=crop&w=480&h=600&q=78"
-              alt="The Original Cat graphic tee in bone with a blue cat print" width="480" height="600" loading="lazy" decoding="async">
-          </a>
-          <svg class="hero-sticker" viewBox="0 0 120 120" aria-hidden="true" focusable="false">
-            <defs>
-              <path id="tt-circle" d="M60,60 m-41,0 a41,41 0 1,1 82,0 a41,41 0 1,1 -82,0"></path>
-            </defs>
-            <circle cx="60" cy="60" r="57" fill="#ffc4dd" stroke="#1a1216" stroke-width="1.4"></circle>
-            <circle cx="60" cy="60" r="47" fill="none" stroke="#1a1216" stroke-width="0.7" stroke-dasharray="2 4"></circle>
-            <text><textPath href="#tt-circle" startOffset="0">NEW DROP · DROP 04 · PINK ROOM ·</textPath></text>
-            <text x="60" y="70" text-anchor="middle" class="sticker-mark">✦</text>
-          </svg>
-        </div>
+        <aside class="hero-v1-aside">
+          <p class="hero-v1-kicker">Spring / Summer 26</p>
+          <p class="hero-v1-note">Photographed in our Los Angeles studio. Every piece printed by hand, in runs that don't come back.</p>
+          <a class="hero-v1-link" href="about.html">Inside the studio</a>
+        </aside>
+      </div>
+
+      <div class="container hero-v1-foot">
+        <div class="hero-v1-stat"><strong>04</strong><span>Drop</span></div>
+        <div class="hero-v1-stat"><strong>10</strong><span>Small-run styles</span></div>
+        <div class="hero-v1-stat"><strong>240</strong><span>gsm organic cotton</span></div>
+        <div class="hero-v1-stat"><strong>48h</strong><span>Studio dispatch</span></div>
       </div>
     </section>
 
@@ -295,6 +291,15 @@
       <div class="footer-wordmark" aria-hidden="true">trendy.tees</div>
     </div>
   </footer>
+
+  <nav class="concept-switch" aria-label="Homepage concepts">
+    <span>Concept</span>
+    <a href="index.html" aria-current="page">01</a>
+    <a href="index2.html">02</a>
+    <a href="index3.html">03</a>
+    <a href="index4.html">04</a>
+    <a href="index5.html">05</a>
+  </nav>
 
   <script src="assets/js/data.js" defer></script>
   <script src="assets/js/app.js" defer></script>

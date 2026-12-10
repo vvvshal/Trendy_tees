@@ -1,0 +1,517 @@
+/* ==========================================================================
+   Trendy Tees — 2026 editorial refresh
+   Loaded after styles.css. Retunes the type, palette, header and motion so the
+   store reads like an independent studio rather than a template.
+   ========================================================================== */
+
+:root {
+  --paper: #f4eee5;
+  --paper-2: #ece3d6;
+  --surface: #fffdf8;
+  --ink: #141210;
+  --ink-soft: #423b34;
+  --muted: #7b7167;
+  --line: #ded3c3;
+  --line-strong: #c7b9a5;
+
+  --pink-50: #fdf2f5;
+  --pink-100: #fbe0e8;
+  --pink-200: #f5c2d2;
+  --pink-300: #ee93b0;
+  --pink-400: #e15b84;
+  --pink-500: #cf2e63;
+  --pink-600: #a81c4c;
+  --pink-700: #771234;
+  --pink-ink: #3c0818;
+  --butter: #efd39a;
+  --success: #2f6b4f;
+  --danger: #a5202f;
+
+  --font-display: "Archivo", "Helvetica Neue", Arial, sans-serif;
+  --font-serif: "Fraunces", "Iowan Old Style", Georgia, serif;
+  --font-sans: "Archivo", "Helvetica Neue", Arial, sans-serif;
+
+  --radius-sm: 2px;
+  --radius-md: 4px;
+  --radius-lg: 6px;
+  --radius-pill: 3px;
+  --header-h: 78px;
+  --shadow-soft: 0 30px 70px -46px rgba(38, 20, 10, 0.5);
+  --shadow-lift: 0 22px 46px -30px rgba(38, 20, 10, 0.55);
+}
+
+html {
+  background: var(--paper);
+}
+
+body {
+  font-family: var(--font-sans);
+  letter-spacing: 0.002em;
+  background:
+    radial-gradient(72% 46% at 100% 0%, #f8eadf 0%, transparent 58%),
+    radial-gradient(60% 40% at 0% 100%, #f1e6d8 0%, transparent 60%),
+    var(--paper);
+  animation: tt-page-in 0.55s ease both;
+}
+
+@keyframes tt-page-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+/* Fine paper grain that breaks up flat digital gradients */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  opacity: 0.035;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+/* ── Typography ─────────────────────────────────────────── */
+
+h1, h2, h3, h4,
+.brand,
+.section-title,
+.hero-title,
+.page-title,
+.signup-title,
+.order-title,
+.about-title,
+.pdp-title,
+.cart-drawer-title {
+  font-optical-sizing: auto;
+}
+
+.section-title,
+.page-title,
+.about-title,
+.hero-title,
+.signup-title,
+.order-title {
+  letter-spacing: -0.048em;
+}
+
+.section-title em,
+.page-title em,
+.about-title em,
+.hero-title em,
+.signup-title em,
+.order-title em,
+.pull-quote {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-weight: 400;
+  letter-spacing: -0.015em;
+}
+
+.eyebrow {
+  font-size: 0.66rem;
+  letter-spacing: 0.26em;
+  color: var(--pink-700);
+}
+
+.eyebrow::before {
+  width: 1.4rem;
+  height: 1px;
+  border-radius: 0;
+  background: var(--pink-500);
+}
+
+.section-lede,
+.hero-lede,
+.page-lede,
+.about-lede,
+.pdp-blurb {
+  color: var(--ink-soft);
+}
+
+.link-arrow {
+  font-size: 0.78rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+/* ── Buttons + chips: squared, editorial ────────────────── */
+
+.btn {
+  border-radius: var(--radius-sm);
+  min-height: 50px;
+  padding-inline: 1.45rem;
+  font-size: 0.78rem;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+}
+
+.btn--primary {
+  background: var(--ink);
+  color: var(--paper);
+}
+
+.btn--primary:hover {
+  background: var(--pink-600);
+}
+
+.btn--ghost {
+  border-color: var(--line-strong);
+  background: transparent;
+}
+
+.btn--ghost:hover {
+  background: transparent;
+  border-color: var(--ink);
+}
+
+.btn--pink {
+  background: var(--pink-500);
+}
+
+.chip,
+.bag-btn,
+.select-wrap select,
+.shop-search,
+.footer-news,
+.signup-form,
+.size-btn {
+  border-radius: var(--radius-sm);
+}
+
+.bag-btn {
+  border-color: var(--line-strong);
+  background: transparent;
+}
+
+.bag-btn:hover {
+  background: var(--surface);
+}
+
+.bag-count {
+  border-radius: 2px;
+}
+
+.count-badge {
+  border-radius: 2px;
+}
+
+/* ── Announcement bar ───────────────────────────────────── */
+
+.announce {
+  background: var(--ink);
+  color: #f7ecec;
+  font-size: 0.62rem;
+  letter-spacing: 0.2em;
+}
+
+.announce .dot {
+  background: var(--pink-400);
+}
+
+.announce-side {
+  color: var(--pink-200);
+}
+
+/* ── Header: navigation left, brand right ───────────────── */
+
+.site-header {
+  background: rgba(244, 238, 229, 0.82);
+  border-bottom: 1px solid var(--line);
+}
+
+.site-header.is-scrolled {
+  background: rgba(244, 238, 229, 0.95);
+  box-shadow: 0 22px 50px -44px rgba(38, 20, 10, 0.6);
+}
+
+.header-inner {
+  display: flex;
+  align-items: center;
+  gap: clamp(0.9rem, 2.2vw, 1.8rem);
+  min-height: var(--header-h);
+}
+
+.nav-toggle {
+  order: 0;
+  margin-left: 0;
+}
+
+.primary-nav {
+  order: 1;
+  justify-content: flex-start;
+  gap: clamp(1.1rem, 2.4vw, 2.2rem);
+}
+
+.primary-nav a {
+  font-size: 0.74rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--ink-soft);
+}
+
+.brand {
+  order: 2;
+  margin-left: auto;
+  justify-self: auto;
+  font-family: var(--font-display);
+  font-weight: 700;
+  letter-spacing: -0.045em;
+  text-transform: lowercase;
+}
+
+.brand span {
+  color: var(--pink-500);
+}
+
+.header-actions {
+  order: 3;
+  margin-left: 0;
+}
+
+/* Mobile overlay: menu left, brand right */
+.mobile-nav-head {
+  flex-direction: row-reverse;
+}
+
+/* ── Surfaces + cards ───────────────────────────────────── */
+
+.product-media,
+.collection-card,
+.hero-main,
+.story-media,
+.pdp-stage,
+.pdp-thumb,
+.cart-summary,
+.checkout-summary,
+.order-card,
+.contact-card,
+.size-dialog {
+  border-radius: var(--radius-sm);
+}
+
+.product-card {
+  transition: transform 0.4s cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+.product-media {
+  border-color: var(--line);
+  background: var(--paper-2);
+}
+
+.product-media::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  box-shadow: inset 0 0 0 1px rgba(255, 253, 248, 0.25);
+}
+
+.product-name {
+  font-weight: 600;
+}
+
+.product-kicker {
+  letter-spacing: 0.2em;
+}
+
+.quick-add,
+.wish-btn {
+  border-radius: 2px;
+}
+
+.wish-btn {
+  background: rgba(255, 253, 248, 0.92);
+}
+
+.quick-add {
+  background: rgba(255, 253, 248, 0.94);
+}
+
+.quick-add:hover {
+  background: var(--ink);
+  border-color: var(--ink);
+}
+
+.badge {
+  border-radius: 2px;
+  letter-spacing: 0.16em;
+}
+
+.collection-body {
+  color: #fffdf8;
+}
+
+.collection-arrow {
+  border-radius: 2px;
+}
+
+/* ── Marquee ────────────────────────────────────────────── */
+
+.marquee {
+  background: var(--ink);
+  color: var(--paper);
+  border-block: 0;
+}
+
+.marquee-group span {
+  font-size: clamp(0.82rem, 1.4vw, 1rem);
+  letter-spacing: 0.14em;
+}
+
+.marquee-group i {
+  color: var(--pink-400);
+}
+
+/* ── Story / values / signup ───────────────────────────── */
+
+.story {
+  background:
+    radial-gradient(70% 80% at 90% 0%, #f7e7dc 0%, transparent 60%),
+    var(--paper-2);
+  border-block: 1px solid var(--line);
+}
+
+.value svg {
+  color: var(--pink-600);
+}
+
+.signup {
+  background: var(--pink-600);
+}
+
+.signup-form {
+  background: var(--surface);
+}
+
+/* ── Footer ─────────────────────────────────────────────── */
+
+.site-footer {
+  background: var(--ink);
+  color: #f0e4e4;
+}
+
+.footer-col h3 {
+  color: var(--pink-300);
+  letter-spacing: 0.24em;
+}
+
+.footer-wordmark {
+  color: var(--pink-500);
+  letter-spacing: -0.06em;
+}
+
+.footer-brand .brand {
+  color: #fffdf8;
+}
+
+/* ── Motion polish ──────────────────────────────────────── */
+
+[data-reveal] {
+  opacity: 0;
+  transform: translateY(26px);
+  filter: blur(6px);
+  transition:
+    opacity 0.75s cubic-bezier(0.2, 0.7, 0.2, 1),
+    transform 0.75s cubic-bezier(0.2, 0.7, 0.2, 1),
+    filter 0.75s cubic-bezier(0.2, 0.7, 0.2, 1);
+  transition-delay: var(--d, 0ms);
+}
+
+[data-reveal].is-in {
+  opacity: 1;
+  transform: none;
+  filter: blur(0);
+}
+
+.product-img {
+  transition: opacity 0.55s ease, transform 1s cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+.product-card.has-alt:hover .product-img--front,
+.product-card:hover .product-img {
+  transform: scale(1.045);
+}
+
+a,
+button {
+  -webkit-tap-highlight-color: transparent;
+}
+
+:focus-visible {
+  outline: 2px solid var(--pink-600);
+  outline-offset: 3px;
+  border-radius: 1px;
+}
+
+::selection {
+  background: var(--ink);
+  color: var(--paper);
+}
+
+/* ── Responsive header ─────────────────────────────────── */
+
+@media (max-width: 980px) {
+  .header-inner {
+    display: flex;
+    gap: 0.75rem;
+  }
+
+  .nav-toggle {
+    order: 0;
+    display: grid;
+  }
+
+  .primary-nav {
+    display: none;
+  }
+
+  .brand {
+    order: 1;
+    margin-inline: auto;
+  }
+
+  .header-actions {
+    order: 2;
+  }
+}
+
+@media (max-width: 720px) {
+  .announce {
+    letter-spacing: 0.14em;
+  }
+
+  .hero-sticker {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  body {
+    animation: none;
+  }
+
+  [data-reveal] {
+    filter: none;
+  }
+}
+
+/* ── Scroll progress + anchored navigation ─────────────── */
+
+html {
+  scroll-padding-top: calc(var(--header-h) + 1.5rem);
+  scrollbar-gutter: stable;
+}
+
+.scroll-progress {
+  position: fixed;
+  inset: 0 0 auto 0;
+  z-index: 60;
+  height: 2px;
+  background: linear-gradient(90deg, var(--pink-600), var(--pink-400));
+  transform: scaleX(0);
+  transform-origin: 0 50%;
+  pointer-events: none;
+  transition: transform 0.1s linear;
+}
